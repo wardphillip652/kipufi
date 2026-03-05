@@ -1,0 +1,26 @@
+# KipuFi Backend - Python Dependencies
+# Instalar con: pip install -r requirements.txt
+
+# ── Stellar SDK ────────────────────────────────────────────────────────────────
+stellar-sdk==10.0.0         # SDK oficial de Stellar para Python
+                            # Docs: https://stellar-sdk.readthedocs.io
+
+# ── HTTP & Async ───────────────────────────────────────────────────────────────
+httpx==0.27.0               # Cliente HTTP moderno (usado por stellar-sdk)
+aiohttp==3.9.5              # Async HTTP para llamadas a Soroban RPC
+anyio==4.4.0
+
+# ── Data & Export ──────────────────────────────────────────────────────────────
+pandas==2.2.2               # Procesamiento y análisis de datos financieros
+openpyxl==3.1.4             # Exportar a Excel .xlsx (compatibilidad máxima)
+xlsxwriter==3.2.0           # Formato avanzado en Excel (gráficos, estilos)
+
+# ── API Server ─────────────────────────────────────────────────────────────────
+fastapi==0.111.0            # Framework API REST (conecta con el frontend React)
+uvicorn==0.30.1             # Servidor ASGI para FastAPI
+pydantic==2.7.4             # Validación de datos
+
+# ── Utils ──────────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1        # Variables de entorno (.env)
+rich==13.7.1                # Output bonito en consola
+loguru==0.7.2               # Logging estructurado

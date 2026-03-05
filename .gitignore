@@ -1,0 +1,33 @@
+# Entorno virtual Python - NUNCA subir
+venv/
+.venv/
+env/
+ENV/
+
+# Variables de entorno - NUNCA subir
+.env
+*.env
+
+# Compilacion Rust (pesado)
+kipufi-contract/target/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node modules y build Next.js
+node_modules/
+.next/
+
+# Exports generados
+kipufi-backend/exports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
