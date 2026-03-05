@@ -1,10 +1,10 @@
-# Entorno virtual Python - NUNCA subir
+# Entorno virtual Python
 venv/
 .venv/
 env/
 ENV/
 
-# Variables de entorno - NUNCA subir
+# Variables de entorno 
 .env
 *.env
 
